@@ -1,0 +1,14 @@
+{
+  "id": "/",
+  "name": "Duka POS Pro",
+  "short_name": "Duka POS",
+  "description": "Offline-ready point of sale and inventory management for your shop.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#11171e",
+  "theme_color": "#1A212A",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
